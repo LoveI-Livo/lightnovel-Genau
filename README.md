@@ -1,4 +1,4 @@
-# 轻小说文库 · Genau（上游镜像）
+# 轻小说文库 · Genau
 
 本仓是 [mikufoxxx/Wenku8_Flutter](https://github.com/mikufoxxx/Wenku8_Flutter) 的上游镜像，**只同步代码**。
 
