@@ -1,6 +1,10 @@
-# 轻小说文库 · 改版
+# 轻小说文库 · Genau（上游镜像）
 
-基于 [mikufoxxx/Wenku8_Flutter](https://github.com/mikufoxxx/Wenku8_Flutter) 的二次开发版本。
+本仓是 [mikufoxxx/Wenku8_Flutter](https://github.com/mikufoxxx/Wenku8_Flutter) 的上游镜像，**只同步代码**。
+
+- 不发布安装包，不提供 APK / IPA / 源码压缩包
+- 不打版本标签，不建 Release
+- 代码结构与上游保持一致，构建方式见 [docs/BUILD.md](docs/BUILD.md)
 
 ## 致敬
 
@@ -10,24 +14,10 @@
 - **[MewX/light-novel-library_Wenku8_Android](https://github.com/MewX/light-novel-library_Wenku8_Android)** —— 更早的 Android 版本，本项目间接继承其设计与数据格式
 - 所有第三方组件、字体与资源的作者（见应用内「开源许可」页）
 
-本改版仅做功能补充与项目信息整理，原作者版权与贡献全部保留。
+原作者版权与贡献全部保留。
 
-## 下载安装
+## 范围
 
-- **Android / iOS 最新版**：同一个发布页 [v0.7.9](https://github.com/LoveI-Livo/qingxiaoshuo-wenku/releases/tag/v0.7.9)
-- **Android 直接下载**：[APK](https://github.com/LoveI-Livo/qingxiaoshuo-wenku/releases/download/v0.7.9/qingxiaoshuo-wenku-0.7.9-android.apk)
-- **iOS 直接下载**：[未签名 IPA](https://github.com/LoveI-Livo/qingxiaoshuo-wenku/releases/download/v0.7.9/qingxiaoshuo-wenku-0.7.9-ios-unsigned.ipa)（需 TrollStore 或自签工具安装）
-
-所有版本与安装包见 [Releases](https://github.com/LoveI-Livo/qingxiaoshuo-wenku/releases)。
+本仓仅用于代码留档与上游同步；应用分发、版本记录不在本仓进行。
 
 云端解析接口的部署说明见 [server/cloud-parse](server/cloud-parse/README.md)。
-
-## 源码
-
-- 源码仓库：[LoveI-Livo/qingxiaoshuo-wenku](https://github.com/LoveI-Livo/qingxiaoshuo-wenku)
-- 源码包：[qingxiaoshuo-wenku-0.7.9-source.zip](https://github.com/LoveI-Livo/qingxiaoshuo-wenku/releases/download/v0.7.9/qingxiaoshuo-wenku-0.7.9-source.zip)
-- 构建说明见 [docs/BUILD.md](docs/BUILD.md)。
-
-## 更新记录
-
-版本更新内容只在 GitHub Releases 发布页展示，本 README 不再重复。
