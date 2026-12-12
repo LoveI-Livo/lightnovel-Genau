@@ -3,6 +3,7 @@
 本仓是 [mikufoxxx/Wenku8_Flutter](https://github.com/mikufoxxx/Wenku8_Flutter) 的上游镜像，**只同步代码**。
 
 - 不发布安装包，不提供 APK / IPA / 源码压缩包
+- 安装包、版本记录与源码包另存于私密仓库 `LoveI-Livo/qingxiaoshuo-wenku-private-migrate`（[打开](https://github.com/LoveI-Livo/qingxiaoshuo-wenku-private-migrate)，未登录会 404，属权限机制）
 - 不打版本标签，不建 Release
 - 代码结构与上游保持一致，构建方式见 [docs/BUILD.md](docs/BUILD.md)
 
